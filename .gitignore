@@ -1,0 +1,26 @@
+# IDEs and Editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS generated files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# Logs and databases
+*.log
+*.sql
+*.sqlite
+
+# WordPress and vendor directories
+node_modules/
+vendor/
+.env
+.env.local
+.env.development
+.env.production
